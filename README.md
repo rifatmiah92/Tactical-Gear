@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+## 📝 Project Name :- 
+Tactical-Gear
+## 📝 Project Demo Link :-
+## 📝 Project Description
+Eti holo akti responsive Full-Stack web application jeti **Next.js (App Router)** ebong **Firebase Authentication** diye toiri kora hoyeche. Ei platform-e user-ra vibinno item (Product/Event) browse korte parbe ebong authenticated user-ra tader item gulo manage korte parbe. Projert-tite clean UI, responsive layout ebong user experience-er upor gurutto dewa hoyeche.
 
-# Run and deploy your AI Studio app
+## ✨ Project Key Features
+* **Modern Routing:** Next.js App Router-er maddhome dynamic ebong fast navigation.
+* **Secure Authentication:** Firebase-er maddhome Email/Password ebong Google login system.
+* **Protected Pages:** `/items/add` ebong `/items/manage` page gulo shudhumatro logged-in user-der jonno accessible.
+* **Filtering & Search:** `/items` page-e category ebong search functionality.
+* **Dynamic Details:** Prottek-ti item-er jonno alada detail view (`/items/[id]`).
+* **Responsive Design:** Mobile, Tablet ebong Desktop-er jonno optimized Tailwind CSS UI.
+* **Action Feedback:** Form submission-er por Toast notification ba confirmation message.
 
-This contains everything you need to run your app locally.
+## 🛠️ Technologies Used
+* **Frontend:** Next.js 14+ (App Router), Tailwind CSS, Lucide React (Icons).
+* **Backend/Auth:** Firebase Authentication.
+* **State Management:** React Context API.
+* **Deployment:** Vercel.
 
-View your app in AI Studio: https://ai.studio/apps/b546bdc6-28b4-4e30-8147-5d5af1a98891
+## 🚀 Setup & Installation Instructions
 
-## Run Locally
+Local machine-e projer-ti run korar jonno nicher steps gulo follow korun:
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
