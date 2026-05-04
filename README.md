@@ -1,6 +1,6 @@
-## 📝 Project Name :- 
-Tactical-Gear
-## 📝 Project Demo Link :-
+## 📝 Project Name :- TechCore (Tactical Gear)
+
+## 📝 Project Demo Link :-https://tactical-gear.netlify.app/items
 ## 📝 Project Description
 Eti holo akti responsive Full-Stack web application jeti **Next.js (App Router)** ebong **Firebase Authentication** diye toiri kora hoyeche. Ei platform-e user-ra vibinno item (Product/Event) browse korte parbe ebong authenticated user-ra tader item gulo manage korte parbe. Projert-tite clean UI, responsive layout ebong user experience-er upor gurutto dewa hoyeche.
 
