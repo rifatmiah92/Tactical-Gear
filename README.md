@@ -19,7 +19,4 @@ Eti holo akti responsive Full-Stack web application jeti **Next.js (App Router)*
 * **State Management:** React Context API.
 * **Deployment:** Vercel.
 
-## 🚀 Setup & Installation Instructions
-
-Local machine-e projer-ti run korar jonno nicher steps gulo follow korun:
 
